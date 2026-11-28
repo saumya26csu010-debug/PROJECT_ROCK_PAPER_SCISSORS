@@ -77,3 +77,24 @@ srand(time(NULL));
         }
 
         printf("\n========== MATCH RESULT ==========\n");
+        if (playerScore == 3)
+        {
+            printf("Congratulations! YOU WON THE MATCH!\n");
+        }
+        else
+        {
+            printf("Computer won the match! Better luck next time.\n");
+        }
+
+        printf("\nPlay again?\n");
+        printf("1. Yes\n");
+        printf("0. No\n");
+        printf("Enter choice: ");
+        scanf("%d", &playAgain);
+
+    } while (playAgain == 1);
+
+    printf("\nThanks for playing!\n");
+
+    return 0;
+}
