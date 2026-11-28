@@ -20,3 +20,33 @@ srand(time(NULL));
         printf("   ROCK PAPER SCISSORS GAME\n");
         printf("================================\n");
         printf("First to 3 points wins!\n");
+
+
+ while (playerScore < 3 && computerScore < 3)
+        {
+            printf("\n--- Round %d ---\n", round);
+
+            printf("\nChoose your move:\n");
+            printf("1. Rock\n");
+            printf("2. Paper\n");
+            printf("3. Scissors\n");
+            printf("Enter choice: ");
+
+            if (scanf("%d", &player) != 1)
+            {
+                printf("Invalid input! Please enter a number.\n");
+
+                while (getchar() != '\n');
+                continue;
+            }
+
+            if (player < 1 || player > 3)
+            {
+                printf("Invalid choice! Try again.\n");
+                continue;
+            }
+
+            computer = rand() % 3 + 1;
+
+            printf("\nYou chose: %s\n", choices[player]);
+            printf("Computer chose: %s\n", choices[computer]);
