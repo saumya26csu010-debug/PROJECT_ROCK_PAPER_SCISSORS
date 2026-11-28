@@ -7,3 +7,16 @@ int main()
     int playerScore, computerScore;
     int round, playAgain;
     char *choices[] = {"", "Rock", "Paper", "Scissors"};
+
+srand(time(NULL));
+
+    do
+    {
+        playerScore = 0;
+        computerScore = 0;
+        round = 1;
+
+        printf("\n================================\n");
+        printf("   ROCK PAPER SCISSORS GAME\n");
+        printf("================================\n");
+        printf("First to 3 points wins!\n");
