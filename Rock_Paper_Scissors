@@ -50,3 +50,30 @@ srand(time(NULL));
 
             printf("\nYou chose: %s\n", choices[player]);
             printf("Computer chose: %s\n", choices[computer]);
+            
+            if (player == computer)
+            {
+                printf("Result: It's a draw!\n");
+            }
+            else if ((player == 1 && computer == 3) ||
+                     (player == 2 && computer == 1) ||
+                     (player == 3 && computer == 2))
+            {
+                printf("Result: You win this round!\n");
+                playerScore++;
+            }
+            else
+            {
+                printf("Result: Computer wins this round!\n");
+                computerScore++;
+            }
+
+            printf("\n========== SCOREBOARD ==========\n");
+            printf("You      : %d\n", playerScore);
+            printf("Computer : %d\n", computerScore);
+            printf("================================\n");
+
+            round++;
+        }
+
+        printf("\n========== MATCH RESULT ==========\n");
